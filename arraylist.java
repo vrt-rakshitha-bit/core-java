@@ -1,9 +1,15 @@
 package svpcet;
 
-public class arraylist {
+import java.util.ArrayList;
+public class arraylist{
+	public static void main(String args[]) {
+		ArrayList<Integer> number=new ArrayList();
 
-	public arraylist() {
-		// TODO Auto-generated constructor stub
+		number.add(10);
+		number.add(20);
+		number.add(30);
+		number.add(40);
+		
+		System.out.println(number);
 	}
-
 }
